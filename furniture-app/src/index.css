@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-grey-3 font-primary text-base leading-relaxed;
+  }
+  .section {
+    @apply py-[50px] lg:py-[70px];
+  }
+  .title {
+    @apply text-2xl lg:text-[40px] leading-tight font-semibold mb-4;
+  }
+  .subtitle {
+    @apply text-[18px] lg:text-[20px] leading-relaxed mb-5 lg:mb-9;
+  }
+}
+
+@font-face {
+    font-family: 'IRANSansWeb';
+    src: url('../public/fonts/IRANSansWeb.eot');
+    src: url('../public/fonts/IRANSansWeb.eot') format('embedded-opentype'), url('../public/fonts/IRANSansWeb.woff') format('woff'), url('../public/fonts/IRANSansWeb.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+*{
+    font-family: 'IRANSansWeb' !important;;
+}
